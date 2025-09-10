@@ -1,0 +1,32 @@
+{
+    "name": "magicai-website",
+    "version": "1.0.0",
+    "description": "Modern website template with PHP and Tailwind CSS",
+    "main": "index.php",
+    "scripts": {
+        "dev": "node build.js dev",
+        "build": "NODE_ENV=production node build.js build",
+        "start": "php -S localhost:8000 -t public",
+        "watch:css": "tailwindcss -i ./assets/css/style.css -o ./public/assets/css/style.css --watch",
+        "watch:server": "live-server --port=3000 --open=./public/index.php",
+        "dev:all": "concurrently \"npm run dev\" \"npm run watch:css\" \"npm run watch:server\""
+    },
+    "keywords": ["php", "tailwind", "template", "website"],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "autoprefixer": "^10.4.16",
+        "concurrently": "^8.2.2",
+        "cssnano": "^6.0.1",
+        "esbuild": "^0.18.20",
+        "esbuild-sass-plugin": "^2.10.0",
+        "fs-extra": "^11.1.1",
+        "live-server": "^1.2.2",
+        "postcss": "^8.4.31",
+        "postcss-cli": "^10.1.0",
+        "prettier": "^3.1.1",
+        "prettier-plugin-tailwindcss": "^0.5.9",
+        "sass": "^1.69.5",
+        "tailwindcss": "^3.4.0"
+    }
+}
